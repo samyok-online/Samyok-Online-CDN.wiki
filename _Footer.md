@@ -1,1 +1,1 @@
-COPYRIGHT (c) SAMYOK NEPAL. USAGE IS ALLOWED WITH PROPER ATTRIBUTION. 
+All code samples in this file require the use of the [USACO C++ template](http://cdn.samyok.us/usaco/template.cpp.txt). 
