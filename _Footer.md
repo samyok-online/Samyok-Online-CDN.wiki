@@ -1,1 +1,1 @@
-All code samples in this file require the use of the [USACO C++ template](http://cdn.samyok.us/usaco/template.cpp.txt). 
+All code samples in this wiki require the use of the [USACO C++ template](http://cdn.samyok.us/usaco/template.cpp.txt). 
