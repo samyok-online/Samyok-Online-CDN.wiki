@@ -1,1 +1,1 @@
-Feel free to use this as you wish! 
+Feel free to use this as you wish! (You must give credit though! :+1:)
